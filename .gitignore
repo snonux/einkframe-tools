@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# Pictures belong in $EINKFRAME_ASSETS, not here (see AGENTS.md); only examples/ is tracked.
+*.jpg
+*.jpeg
+*.png
+*.webp
+!examples/*.jpg

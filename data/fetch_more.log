@@ -1,0 +1,512 @@
+=== NASA JPL Visions of the Future ===
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/grand_tour.jpg
+  ok nasa-jpl-grand_tour.jpg (424397 bytes)
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/mars.jpg
+  ok nasa-jpl-mars.jpg (771490 bytes)
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/venus.jpg
+  ok nasa-jpl-venus.jpg (380009 bytes)
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/earth.jpg
+  ok nasa-jpl-earth.jpg (803973 bytes)
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/ceres.jpg
+  ok nasa-jpl-ceres.jpg (584209 bytes)
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/enceladus.jpg
+  ok nasa-jpl-enceladus.jpg (438765 bytes)
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/europa.jpg
+  ok nasa-jpl-europa.jpg (462493 bytes)
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/jupiter.jpg
+  ok nasa-jpl-jupiter.jpg (478904 bytes)
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/titan.jpg
+  retry 1/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/titan.jpg: <urlopen error [Errno 111] Connection refused>; sleep 1s
+  retry 2/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/titan.jpg: <urlopen error [Errno 111] Connection refused>; sleep 2s
+  retry 3/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/titan.jpg: <urlopen error [Errno 111] Connection refused>; sleep 4s
+  FAIL nasa-jpl-titan.jpg
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/kepler16b.jpg
+  retry 1/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/kepler16b.jpg: <urlopen error [Errno 111] Connection refused>; sleep 1s
+  retry 2/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/kepler16b.jpg: <urlopen error [Errno 111] Connection refused>; sleep 2s
+  retry 3/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/kepler16b.jpg: <urlopen error [Errno 111] Connection refused>; sleep 4s
+  FAIL nasa-jpl-kepler16b.jpg
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/kepler186f.jpg
+  retry 1/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/kepler186f.jpg: <urlopen error [Errno 111] Connection refused>; sleep 1s
+  retry 2/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/kepler186f.jpg: <urlopen error [Errno 111] Connection refused>; sleep 2s
+  retry 3/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/kepler186f.jpg: <urlopen error [Errno 111] Connection refused>; sleep 4s
+  FAIL nasa-jpl-kepler186f.jpg
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/nightlife.jpg
+  retry 1/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/nightlife.jpg: <urlopen error [Errno 111] Connection refused>; sleep 1s
+  retry 2/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/nightlife.jpg: <urlopen error [Errno 111] Connection refused>; sleep 2s
+  retry 3/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/nightlife.jpg: <urlopen error [Errno 111] Connection refused>; sleep 4s
+  FAIL nasa-jpl-nightlife.jpg
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/trappist.jpg
+  retry 1/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/trappist.jpg: <urlopen error [Errno 111] Connection refused>; sleep 1s
+  retry 2/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/trappist.jpg: <urlopen error [Errno 111] Connection refused>; sleep 2s
+  retry 3/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/trappist.jpg: <urlopen error [Errno 111] Connection refused>; sleep 4s
+  FAIL nasa-jpl-trappist.jpg
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/51pegasib.jpg
+  retry 1/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/51pegasib.jpg: <urlopen error [Errno 111] Connection refused>; sleep 1s
+  retry 2/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/51pegasib.jpg: <urlopen error [Errno 111] Connection refused>; sleep 2s
+  retry 3/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/51pegasib.jpg: <urlopen error [Errno 111] Connection refused>; sleep 4s
+  FAIL nasa-jpl-51pegasib.jpg
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/55-cancri-e.jpg
+  ok nasa-jpl-55-cancri-e.jpg (366308 bytes)
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/atomic-clock-blue.jpg
+  retry 1/3 for https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/atomic-clock-blue.jpg: <urlopen error [Errno 111] Connection refused>; sleep 1s
+  ok nasa-jpl-atomic-clock-blue.jpg (588769 bytes)
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/atomic-clock-orange.jpg
+  ok nasa-jpl-atomic-clock-orange.jpg (570831 bytes)
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/atomic-clock-red.jpg
+  ok nasa-jpl-atomic-clock-red.jpg (554031 bytes)
+  GET https://web.archive.org/web/20201231212615im_/http://www.jpl.nasa.gov/visions-of-the-future/images/superearth.jpg
+  ok nasa-jpl-superearth.jpg (81724 bytes)
+=== NASA space colony / Guidice / Davis ===
+  GET https://images-assets.nasa.gov/image/ARC-1976-AC76-0525/ARC-1976-AC76-0525~orig.jpg
+  ok nasa-arc-1976-ac76-0525.jpg (2988463 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1976-AC76-0297/ARC-1976-AC76-0297~orig.jpg
+  ok nasa-arc-1976-ac76-0297.jpg (2892434 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1976-AC76-0296/ARC-1976-AC76-0296~orig.jpg
+  ok nasa-arc-1976-ac76-0296.jpg (2930646 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1975-AC75-1086-1/ARC-1975-AC75-1086-1~orig.jpg
+  ok nasa-arc-1975-ac75-1086-1.jpg (4277039 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1975-AC75-1086/ARC-1975-AC75-1086~orig.jpg
+  ok nasa-arc-1975-ac75-1086.jpg (3905869 bytes)
+  GET https://images-assets.nasa.gov/image/AC76-0628/AC76-0628~orig.jpg
+  ok nasa-ac76-0628.jpg (29486299 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1976-AC76-0965/ARC-1976-AC76-0965~orig.jpg
+  ok nasa-arc-1976-ac76-0965.jpg (3667199 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1975-AC75-1924/ARC-1975-AC75-1924~orig.jpg
+  ok nasa-arc-1975-ac75-1924.jpg (3510480 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1976-AC76-1089/ARC-1976-AC76-1089~orig.jpg
+  ok nasa-arc-1976-ac76-1089.jpg (3357015 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1975-AC75-2621/ARC-1975-AC75-2621~orig.jpg
+  ok nasa-arc-1975-ac75-2621.jpg (7584127 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1978-AC78-0330-4/ARC-1978-AC78-0330-4~orig.jpg
+  ok nasa-arc-1978-ac78-0330-4.jpg (2774519 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1975-AC75-1920/ARC-1975-AC75-1920~orig.jpg
+  ok nasa-arc-1975-ac75-1920.jpg (7782979 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1975-AC75-1886/ARC-1975-AC75-1886~orig.jpg
+  ok nasa-arc-1975-ac75-1886.jpg (6053610 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1973-AC73-4247-2/ARC-1973-AC73-4247-2~orig.jpg
+  ok nasa-arc-1973-ac73-4247-2.jpg (3819005 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1973-AC73-4247/ARC-1973-AC73-4247~orig.jpg
+  ok nasa-arc-1973-ac73-4247.jpg (4259909 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1977-AC77-0475-7/ARC-1977-AC77-0475-7~orig.jpg
+  ok nasa-arc-1977-ac77-0475-7.jpg (6886815 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1977-AC77-0475-2/ARC-1977-AC77-0475-2~orig.jpg
+  ok nasa-arc-1977-ac77-0475-2.jpg (5350846 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1977-AC77-0475-3/ARC-1977-AC77-0475-3~orig.jpg
+  ok nasa-arc-1977-ac77-0475-3.jpg (6608087 bytes)
+  GET https://images-assets.nasa.gov/image/ARC-1975-AC75-1887/ARC-1975-AC75-1887~orig.jpg
+  retry 1/3 for https://images-assets.nasa.gov/image/ARC-1975-AC75-1887/ARC-1975-AC75-1887~orig.jpg: HTTP Error 403: Forbidden; sleep 1s
+  retry 2/3 for https://images-assets.nasa.gov/image/ARC-1975-AC75-1887/ARC-1975-AC75-1887~orig.jpg: HTTP Error 403: Forbidden; sleep 2s
+  retry 3/3 for https://images-assets.nasa.gov/image/ARC-1975-AC75-1887/ARC-1975-AC75-1887~orig.jpg: HTTP Error 403: Forbidden; sleep 4s
+  FAIL nasa-arc-1975-ac75-1887.jpg
+  GET https://images-assets.nasa.gov/image/ARC-1975-AC75-1888/ARC-1975-AC75-1888~orig.jpg
+  retry 1/3 for https://images-assets.nasa.gov/image/ARC-1975-AC75-1888/ARC-1975-AC75-1888~orig.jpg: HTTP Error 403: Forbidden; sleep 1s
+  retry 2/3 for https://images-assets.nasa.gov/image/ARC-1975-AC75-1888/ARC-1975-AC75-1888~orig.jpg: HTTP Error 403: Forbidden; sleep 2s
+  retry 3/3 for https://images-assets.nasa.gov/image/ARC-1975-AC75-1888/ARC-1975-AC75-1888~orig.jpg: HTTP Error 403: Forbidden; sleep 4s
+  FAIL nasa-arc-1975-ac75-1888.jpg
+  GET https://images-assets.nasa.gov/image/ARC-1975-AC75-1889/ARC-1975-AC75-1889~orig.jpg
+  retry 1/3 for https://images-assets.nasa.gov/image/ARC-1975-AC75-1889/ARC-1975-AC75-1889~orig.jpg: HTTP Error 403: Forbidden; sleep 1s
+  retry 2/3 for https://images-assets.nasa.gov/image/ARC-1975-AC75-1889/ARC-1975-AC75-1889~orig.jpg: HTTP Error 403: Forbidden; sleep 2s
+  retry 3/3 for https://images-assets.nasa.gov/image/ARC-1975-AC75-1889/ARC-1975-AC75-1889~orig.jpg: HTTP Error 403: Forbidden; sleep 4s
+  FAIL nasa-arc-1975-ac75-1889.jpg
+  GET https://images-assets.nasa.gov/image/ARC-1975-AC75-1890/ARC-1975-AC75-1890~orig.jpg
+  retry 1/3 for https://images-assets.nasa.gov/image/ARC-1975-AC75-1890/ARC-1975-AC75-1890~orig.jpg: HTTP Error 403: Forbidden; sleep 1s
+  retry 2/3 for https://images-assets.nasa.gov/image/ARC-1975-AC75-1890/ARC-1975-AC75-1890~orig.jpg: HTTP Error 403: Forbidden; sleep 2s
+  retry 3/3 for https://images-assets.nasa.gov/image/ARC-1975-AC75-1890/ARC-1975-AC75-1890~orig.jpg: HTTP Error 403: Forbidden; sleep 4s
+  FAIL nasa-arc-1975-ac75-1890.jpg
+  GET https://images-assets.nasa.gov/image/ARC-1976-AC76-0510/ARC-1976-AC76-0510~orig.jpg
+  retry 1/3 for https://images-assets.nasa.gov/image/ARC-1976-AC76-0510/ARC-1976-AC76-0510~orig.jpg: HTTP Error 403: Forbidden; sleep 1s
+  retry 2/3 for https://images-assets.nasa.gov/image/ARC-1976-AC76-0510/ARC-1976-AC76-0510~orig.jpg: HTTP Error 403: Forbidden; sleep 2s
+  retry 3/3 for https://images-assets.nasa.gov/image/ARC-1976-AC76-0510/ARC-1976-AC76-0510~orig.jpg: HTTP Error 403: Forbidden; sleep 4s
+  FAIL nasa-arc-1976-ac76-0510.jpg
+  GET https://images-assets.nasa.gov/image/ARC-1976-AC76-0511/ARC-1976-AC76-0511~orig.jpg
+  retry 1/3 for https://images-assets.nasa.gov/image/ARC-1976-AC76-0511/ARC-1976-AC76-0511~orig.jpg: HTTP Error 403: Forbidden; sleep 1s
+  retry 2/3 for https://images-assets.nasa.gov/image/ARC-1976-AC76-0511/ARC-1976-AC76-0511~orig.jpg: HTTP Error 403: Forbidden; sleep 2s
+  retry 3/3 for https://images-assets.nasa.gov/image/ARC-1976-AC76-0511/ARC-1976-AC76-0511~orig.jpg: HTTP Error 403: Forbidden; sleep 4s
+  FAIL nasa-arc-1976-ac76-0511.jpg
+  GET https://images-assets.nasa.gov/image/ARC-1976-AC76-0512/ARC-1976-AC76-0512~orig.jpg
+  retry 1/3 for https://images-assets.nasa.gov/image/ARC-1976-AC76-0512/ARC-1976-AC76-0512~orig.jpg: HTTP Error 403: Forbidden; sleep 1s
+  retry 2/3 for https://images-assets.nasa.gov/image/ARC-1976-AC76-0512/ARC-1976-AC76-0512~orig.jpg: HTTP Error 403: Forbidden; sleep 2s
+  retry 3/3 for https://images-assets.nasa.gov/image/ARC-1976-AC76-0512/ARC-1976-AC76-0512~orig.jpg: HTTP Error 403: Forbidden; sleep 4s
+  FAIL nasa-arc-1976-ac76-0512.jpg
+=== Commons France in XXI Century ===
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Helicopter.jpg
+  ok commons-france-in-xxi-century-helicopter.jpg (642571 bytes)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Opera%20avenue.jpg
+  ok commons-france-in-xxi-century-opera-avenue.jpg (386741 bytes)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20War%20cars.jpg
+  FAIL commons-france-in-xxi-century-war-cars.jpg: HTTP Error 429: Too many requests (f061ab2)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20School.jpg
+  ok commons-france-in-xxi-century-school.jpg (678005 bytes)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Correspondance%20cinema.jpg
+  ok commons-france-in-xxi-century-correspondance-cinema.jpg (80634 bytes)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Electric%20train.jpg
+  FAIL commons-france-in-xxi-century-electric-train.jpg: HTTP Error 429: Too many requests (f061ab2)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Air%20firefighters.jpg
+  ok commons-france-in-xxi-century-air-firefighters.jpg (395971 bytes)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Electrical%20construction.jpg
+  FAIL commons-france-in-xxi-century-electrical-construction.jpg: HTTP Error 429: Too many requests (f061ab2)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Barber.jpg
+  FAIL commons-france-in-xxi-century-barber.jpg: HTTP Error 429: Too many requests (f061ab2)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Audio%20journal.jpg
+  ok commons-france-in-xxi-century-audio-journal.jpg (90255 bytes)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Air%20ship.jpg
+  FAIL commons-france-in-xxi-century-air-ship.jpg: HTTP Error 429: Too many requests (f061ab2)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Latest%20fashion.jpg
+  FAIL commons-france-in-xxi-century-latest-fashion.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Air%20rescue.jpg
+  FAIL commons-france-in-xxi-century-air-rescue.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Auto%20rollers.jpg
+  FAIL commons-france-in-xxi-century-auto-rollers.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Dictant%20courrier.jpg
+  FAIL commons-france-in-xxi-century-dictant-courrier.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Military%20cyclists.jpg
+  FAIL commons-france-in-xxi-century-military-cyclists.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Une%20curiosite.jpg
+  FAIL commons-france-in-xxi-century-une-curiosite.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Chemical%20food.jpg
+  FAIL commons-france-in-xxi-century-chemical-food.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Air%20flowers.jpg
+  FAIL commons-france-in-xxi-century-air-flowers.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Concierge.jpg
+  FAIL commons-france-in-xxi-century-concierge.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Chauffage%20au%20Radium.jpg
+  FAIL commons-france-in-xxi-century-chauffage-au-radium.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Air%20cup.jpg
+  FAIL commons-france-in-xxi-century-air-cup.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Phonograph.jpg
+  FAIL commons-france-in-xxi-century-phonograph.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/France%20in%20XXI%20Century.%20Toilette%20madame.jpg
+  FAIL commons-france-in-xxi-century-toilette-madame.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+=== Commons extra PD / free ===
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20house3.jpg
+  FAIL commons-aerial-house3.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Sortie%20de%20l%27op%C3%A9ra%20en%20l%27an%202000%20by%20Albert%20Robida.jpg
+  FAIL commons-sortie-de-l-op-ra-en-l-an-2000-by-albert-robida.jpg: HTTP Error 404: Not Found
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Robida%20-%20Cures%20d%27air%20dans%20la%20montagne.jpg
+  ok commons-albert-robida-cures-d-air-dans-la-montagne.jpg (234730 bytes)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Popular%20Mechanics%20-%201928%2004%20-%20Cover.png
+  FAIL commons-popular-mechanics-1928-04-cover.png: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Popular%20Mechanics%20-%201928%2007%20-%20Cover.png
+  FAIL commons-popular-mechanics-1928-07-cover.png: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Amazing%20Stories%20April%201926.jpg
+  FAIL commons-amazing-stories-april-1926.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Amazing%20Stories%20August%201926.jpg
+  FAIL commons-amazing-stories-august-1926.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Amazing%20Stories%2C%20April%201926.jpg
+  FAIL commons-amazing-stories-april-1926.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/2605%20Amazing%20Stories%20May%201926.jpg
+  FAIL commons-2605-amazing-stories-may-1926.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/2612%20Amazing%20Stories%20December%201926.jpg
+  FAIL commons-2612-amazing-stories-december-1926.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Amazing%20Stories%201927%2008.jpg
+  FAIL commons-amazing-stories-1927-08.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Spacecolony2.jpeg
+  FAIL commons-spacecolony2.jpeg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Spacecolony3.jpeg
+  FAIL commons-spacecolony3.jpeg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Spacecolony4.jpeg
+  FAIL commons-spacecolony4.jpeg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Island%20three%20view%20from%20endcap.jpg
+  FAIL commons-island-three-view-from-endcap.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/External%20view%20of%20a%20Bernal%20sphere%202.jpg
+  FAIL commons-external-view-of-a-bernal-sphere-2.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/A%20bedroom%20in%20an%20off-world%20colony.jpg
+  FAIL commons-a-bedroom-in-an-off-world-colony.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/JPL%20Visions%20of%20the%20Future%2C%20Mars.jpg
+  FAIL commons-jpl-visions-of-the-future-mars.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/JPL%20Visions%20of%20the%20Future%2C%20Europa.jpg
+  FAIL commons-jpl-visions-of-the-future-europa.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/JPL%20Visions%20of%20the%20Future%2C%20Grand%20Tour.jpg
+  FAIL commons-jpl-visions-of-the-future-grand-tour.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Cat-Women%20of%20the%20Moon%20%281953%29%20poster%201.jpg
+  FAIL commons-cat-women-of-the-moon-1953-poster-1.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Forbiddenplanetposter.jpg
+  ok commons-forbiddenplanetposter.jpg (811226 bytes)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Marooned_1969_poster.jpg
+  FAIL commons-marooned-1969-poster.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Plan%209%20from%20Outer%20Space%2C%20poster%2C%20gtfy.07034.jpg
+  FAIL commons-plan-9-from-outer-space-poster-gtfy-07034.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Attackofthe50ftwoman.jpg
+  FAIL commons-attackofthe50ftwoman.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Invasion%20of%20the%20Body%20Snatchers%20%281956%20poster%29.jpg
+  ok commons-invasion-of-the-body-snatchers-1956-poster.jpg (2189728 bytes)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/The%20Invisible%20Ray%20%281936%20poster%29.jpg
+  FAIL commons-the-invisible-ray-1936-poster.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Day%20of%20the%20triffids%20poster.jpg
+  FAIL commons-day-of-the-triffids-poster.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Fabworldofjulesverne.jpg
+  FAIL commons-fabworldofjulesverne.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Flashgordontriptomars.jpg
+  FAIL commons-flashgordontriptomars.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Rudolf%20Heinisch%2C%20Zukunftsvision%20Frankfurt%20am%20Main%2C%201925.jpg
+  FAIL commons-rudolf-heinisch-zukunftsvision-frankfurt-am-main-1925.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/March%20of%20Intellect%20n%C2%B02.jpg
+  FAIL commons-march-of-intellect-n-2.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Caricature%201828.jpg
+  FAIL commons-caricature-1828.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/Diagnosis%20By%20Radio%2C%201925%20%28telemedicine%29.webp
+  FAIL commons-diagnosis-by-radio-1925-telemedicine.webp: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  GET(redir) https://commons.wikimedia.org/wiki/Special:FilePath/A%20doctor%20on%20the%20telephone%20%28which%20is%20linked%20up%20to%20a%20televisio%20Wellcome%20V0011546.jpg
+  FAIL commons-a-doctor-on-the-telephone-which-is-linked-up-to-a-televisio-wellcome-v0011546.jpg: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+=== Alpha Coders personal-use ===
+  search retrofuturism
+  search retro futuristic
+  search synthwave landscape
+  search vaporwave city
+  search outrun
+  search retrowave
+  search sci fi city art
+  search astronaut alien planet
+  GET https://images2.alphacoders.com/873/873009.jpg
+  ok alphacoders-873009.jpg (547472 bytes)
+  GET https://images7.alphacoders.com/331/331249.jpg
+  ok alphacoders-331249.jpg (380295 bytes)
+  GET https://images8.alphacoders.com/829/829732.png
+  ok alphacoders-829732.png (4264607 bytes)
+  GET https://images2.alphacoders.com/588/588386.jpg
+  ok alphacoders-588386.jpg (422841 bytes)
+  GET https://images5.alphacoders.com/841/841721.png
+  ok alphacoders-841721.png (7540468 bytes)
+  GET https://images7.alphacoders.com/865/865098.jpg
+  ok alphacoders-865098.jpg (4693425 bytes)
+  GET https://images4.alphacoders.com/140/1401054.png
+  ok alphacoders-1401054.png (1549914 bytes)
+  GET https://images6.alphacoders.com/140/1407371.jpg
+  ok alphacoders-1407371.jpg (493030 bytes)
+  GET https://images2.alphacoders.com/661/661205.jpg
+  ok alphacoders-661205.jpg (542167 bytes)
+  GET https://images6.alphacoders.com/136/1364255.png
+  ok alphacoders-1364255.png (9288181 bytes)
+  GET https://images2.alphacoders.com/109/1092728.jpg
+  ok alphacoders-1092728.jpg (1892372 bytes)
+  GET https://images3.alphacoders.com/112/1120921.jpg
+  ok alphacoders-1120921.jpg (1541865 bytes)
+  GET https://images.alphacoders.com/754/754783.png
+  ok alphacoders-754783.png (3706150 bytes)
+  GET https://images5.alphacoders.com/100/1001614.jpg
+  ok alphacoders-1001614.jpg (1958682 bytes)
+  GET https://images4.alphacoders.com/102/1026348.png
+  ok alphacoders-1026348.png (2264917 bytes)
+  GET https://images4.alphacoders.com/135/1354074.png
+  ok alphacoders-1354074.png (7220248 bytes)
+  GET https://images7.alphacoders.com/139/1390566.png
+  ok alphacoders-1390566.png (6859815 bytes)
+  GET https://images6.alphacoders.com/141/1412176.png
+  ok alphacoders-1412176.png (17767060 bytes)
+  GET https://images3.alphacoders.com/678/678633.jpg
+  ok alphacoders-678633.jpg (1071817 bytes)
+  GET https://images8.alphacoders.com/829/829564.png
+  ok alphacoders-829564.png (6460843 bytes)
+  GET https://images5.alphacoders.com/872/872037.png
+  ok alphacoders-872037.png (4712260 bytes)
+  GET https://images5.alphacoders.com/872/872304.jpg
+  ok alphacoders-872304.jpg (406722 bytes)
+  GET https://images5.alphacoders.com/920/920285.png
+  ok alphacoders-920285.png (3415111 bytes)
+  GET https://images5.alphacoders.com/140/1402280.png
+  ok alphacoders-1402280.png (8699787 bytes)
+  GET https://images8.alphacoders.com/692/692557.png
+  ok alphacoders-692557.png (11871564 bytes)
+  GET https://images5.alphacoders.com/700/700301.jpg
+  ok alphacoders-700301.jpg (541231 bytes)
+  GET https://images4.alphacoders.com/803/803091.jpg
+  ok alphacoders-803091.jpg (1548911 bytes)
+  GET https://images5.alphacoders.com/823/823517.jpg
+  ok alphacoders-823517.jpg (761679 bytes)
+  GET https://images8.alphacoders.com/829/829503.png
+  ok alphacoders-829503.png (4045328 bytes)
+  GET https://images8.alphacoders.com/829/829728.jpg
+  ok alphacoders-829728.jpg (925769 bytes)
+  GET https://images6.alphacoders.com/829/829729.png
+  ok alphacoders-829729.png (2189528 bytes)
+  GET https://images6.alphacoders.com/829/829967.jpg
+  ok alphacoders-829967.jpg (197335 bytes)
+  GET https://images.alphacoders.com/829/829968.png
+  ok alphacoders-829968.png (344630 bytes)
+  GET https://images7.alphacoders.com/829/829969.jpg
+  ok alphacoders-829969.jpg (1852438 bytes)
+  GET https://images6.alphacoders.com/939/939537.jpg
+  ok alphacoders-939537.jpg (5297127 bytes)
+  GET https://images2.alphacoders.com/754/754564.png
+  ok alphacoders-754564.png (3452004 bytes)
+  GET https://images8.alphacoders.com/754/754593.png
+  ok alphacoders-754593.png (3802053 bytes)
+  GET https://images5.alphacoders.com/701/701401.jpg
+  ok alphacoders-701401.jpg (254106 bytes)
+  GET https://images5.alphacoders.com/829/829971.jpg
+  ok alphacoders-829971.jpg (3708182 bytes)
+  GET https://images.alphacoders.com/141/1410794.png
+  ok alphacoders-1410794.png (18964051 bytes)
+  GET https://images.alphacoders.com/914/914666.png
+  ok alphacoders-914666.png (1274989 bytes)
+  GET https://images7.alphacoders.com/862/862674.jpg
+  ok alphacoders-862674.jpg (237346 bytes)
+  GET https://images2.alphacoders.com/754/754606.jpg
+  ok alphacoders-754606.jpg (596612 bytes)
+  GET https://images2.alphacoders.com/113/1133707.jpg
+  ok alphacoders-1133707.jpg (1624753 bytes)
+  GET https://images4.alphacoders.com/923/923697.png
+  ok alphacoders-923697.png (2883569 bytes)
+  GET https://images6.alphacoders.com/134/1347317.png
+  ok alphacoders-1347317.png (13345849 bytes)
+  GET https://images5.alphacoders.com/925/925468.jpg
+  ok alphacoders-925468.jpg (210508 bytes)
+  GET https://images8.alphacoders.com/105/1054373.jpg
+  ok alphacoders-1054373.jpg (10411537 bytes)
+  GET https://images3.alphacoders.com/114/1140631.jpg
+  ok alphacoders-1140631.jpg (142361 bytes)
+  GET https://images2.alphacoders.com/139/1392276.png
+  ok alphacoders-1392276.png (15273084 bytes)
+  GET https://images5.alphacoders.com/112/1126060.jpg
+  ok alphacoders-1126060.jpg (6580489 bytes)
+  GET https://images6.alphacoders.com/112/1126933.jpg
+  ok alphacoders-1126933.jpg (9550876 bytes)
+  GET https://images6.alphacoders.com/105/1054374.jpg
+  ok alphacoders-1054374.jpg (6275704 bytes)
+  GET https://images2.alphacoders.com/570/570778.jpg
+  ok alphacoders-570778.jpg (560516 bytes)
+  GET https://images2.alphacoders.com/570/570777.jpg
+  ok alphacoders-570777.jpg (349850 bytes)
+  GET https://images6.alphacoders.com/570/570779.jpg
+  ok alphacoders-570779.jpg (259934 bytes)
+  GET https://images7.alphacoders.com/602/602018.jpg
+  ok alphacoders-602018.jpg (246644 bytes)
+  GET https://images8.alphacoders.com/731/731996.jpg
+  ok alphacoders-731996.jpg (947732 bytes)
+  GET https://images5.alphacoders.com/102/1026346.jpg
+  ok alphacoders-1026346.jpg (2552977 bytes)
+  GET https://images8.alphacoders.com/841/841718.jpg
+  ok alphacoders-841718.jpg (2552765 bytes)
+  GET https://images5.alphacoders.com/880/880177.jpg
+  ok alphacoders-880177.jpg (2021703 bytes)
+  GET https://images5.alphacoders.com/940/940528.png
+  ok alphacoders-940528.png (5676595 bytes)
+  GET https://images3.alphacoders.com/117/1174939.jpg
+  ok alphacoders-1174939.jpg (2264038 bytes)
+  GET https://images7.alphacoders.com/101/1010064.jpg
+  ok alphacoders-1010064.jpg (4440696 bytes)
+  GET https://images6.alphacoders.com/107/1070119.jpg
+  ok alphacoders-1070119.jpg (345502 bytes)
+  GET https://images2.alphacoders.com/962/962978.png
+  ok alphacoders-962978.png (13729666 bytes)
+  GET https://images6.alphacoders.com/121/1213573.png
+  ok alphacoders-1213573.png (4244096 bytes)
+  GET https://images5.alphacoders.com/872/872311.png
+  ok alphacoders-872311.png (7853441 bytes)
+  GET https://images8.alphacoders.com/111/1112278.jpg
+  ok alphacoders-1112278.jpg (1095033 bytes)
+  GET https://images3.alphacoders.com/111/1113008.jpg
+  ok alphacoders-1113008.jpg (1120084 bytes)
+=== Converting to 1600x1200 ===
+  converted nasa-jpl-grand_tour-1600x1200.jpg
+  converted nasa-jpl-mars-1600x1200.jpg
+  converted nasa-jpl-venus-1600x1200.jpg
+  converted nasa-jpl-earth-1600x1200.jpg
+  converted nasa-jpl-ceres-1600x1200.jpg
+  converted nasa-jpl-enceladus-1600x1200.jpg
+  converted nasa-jpl-europa-1600x1200.jpg
+  converted nasa-jpl-jupiter-1600x1200.jpg
+  converted nasa-jpl-55-cancri-e-1600x1200.jpg
+  converted nasa-jpl-atomic-clock-blue-1600x1200.jpg
+  converted nasa-jpl-atomic-clock-orange-1600x1200.jpg
+  converted nasa-jpl-atomic-clock-red-1600x1200.jpg
+  converted nasa-jpl-superearth-1600x1200.jpg
+  converted nasa-arc-1976-ac76-0525-1600x1200.jpg
+  converted nasa-arc-1976-ac76-0297-1600x1200.jpg
+  converted nasa-arc-1976-ac76-0296-1600x1200.jpg
+  converted nasa-arc-1975-ac75-1086-1-1600x1200.jpg
+  converted nasa-arc-1975-ac75-1086-1600x1200.jpg
+  converted nasa-ac76-0628-1600x1200.jpg
+  converted nasa-arc-1976-ac76-0965-1600x1200.jpg
+  converted nasa-arc-1975-ac75-1924-1600x1200.jpg
+  converted nasa-arc-1976-ac76-1089-1600x1200.jpg
+  converted nasa-arc-1975-ac75-2621-1600x1200.jpg
+  converted nasa-arc-1978-ac78-0330-4-1600x1200.jpg
+  converted nasa-arc-1975-ac75-1920-1600x1200.jpg
+  converted nasa-arc-1975-ac75-1886-1600x1200.jpg
+  converted nasa-arc-1973-ac73-4247-2-1600x1200.jpg
+  converted nasa-arc-1973-ac73-4247-1600x1200.jpg
+  converted nasa-arc-1977-ac77-0475-7-1600x1200.jpg
+  converted nasa-arc-1977-ac77-0475-2-1600x1200.jpg
+  converted nasa-arc-1977-ac77-0475-3-1600x1200.jpg
+  converted commons-france-in-xxi-century-helicopter-1600x1200.jpg
+  converted commons-france-in-xxi-century-opera-avenue-1600x1200.jpg
+  converted commons-france-in-xxi-century-school-1600x1200.jpg
+  converted commons-france-in-xxi-century-correspondance-cinema-1600x1200.jpg
+  converted commons-france-in-xxi-century-air-firefighters-1600x1200.jpg
+  converted commons-france-in-xxi-century-audio-journal-1600x1200.jpg
+  converted commons-albert-robida-cures-d-air-dans-la-montagne-1600x1200.jpg
+  converted commons-forbiddenplanetposter-1600x1200.jpg
+  converted commons-invasion-of-the-body-snatchers-1956-poster-1600x1200.jpg
+  converted alphacoders-873009-1600x1200.jpg
+  converted alphacoders-331249-1600x1200.jpg
+  converted alphacoders-829732-1600x1200.jpg
+  converted alphacoders-588386-1600x1200.jpg
+  converted alphacoders-841721-1600x1200.jpg
+  converted alphacoders-865098-1600x1200.jpg
+  converted alphacoders-1401054-1600x1200.jpg
+  converted alphacoders-1407371-1600x1200.jpg
+  converted alphacoders-661205-1600x1200.jpg
+  converted alphacoders-1364255-1600x1200.jpg
+  converted alphacoders-1092728-1600x1200.jpg
+  converted alphacoders-1120921-1600x1200.jpg
+  converted alphacoders-754783-1600x1200.jpg
+  converted alphacoders-1001614-1600x1200.jpg
+  converted alphacoders-1026348-1600x1200.jpg
+  converted alphacoders-1354074-1600x1200.jpg
+  converted alphacoders-1390566-1600x1200.jpg
+  converted alphacoders-1412176-1600x1200.jpg
+  converted alphacoders-678633-1600x1200.jpg
+  converted alphacoders-829564-1600x1200.jpg
+  converted alphacoders-872037-1600x1200.jpg
+  converted alphacoders-872304-1600x1200.jpg
+  converted alphacoders-920285-1600x1200.jpg
+  converted alphacoders-1402280-1600x1200.jpg
+  converted alphacoders-692557-1600x1200.jpg
+  converted alphacoders-700301-1600x1200.jpg
+  converted alphacoders-803091-1600x1200.jpg
+  converted alphacoders-823517-1600x1200.jpg
+  converted alphacoders-829503-1600x1200.jpg
+  converted alphacoders-829728-1600x1200.jpg
+  converted alphacoders-829729-1600x1200.jpg
+  converted alphacoders-829967-1600x1200.jpg
+  converted alphacoders-829968-1600x1200.jpg
+  converted alphacoders-829969-1600x1200.jpg
+  converted alphacoders-939537-1600x1200.jpg
+  converted alphacoders-754564-1600x1200.jpg
+  converted alphacoders-754593-1600x1200.jpg
+  converted alphacoders-701401-1600x1200.jpg
+  converted alphacoders-829971-1600x1200.jpg
+  converted alphacoders-1410794-1600x1200.jpg
+  converted alphacoders-914666-1600x1200.jpg
+  converted alphacoders-862674-1600x1200.jpg
+  converted alphacoders-754606-1600x1200.jpg
+  converted alphacoders-1133707-1600x1200.jpg
+  converted alphacoders-923697-1600x1200.jpg
+  converted alphacoders-1347317-1600x1200.jpg
+  converted alphacoders-925468-1600x1200.jpg
+  converted alphacoders-1054373-1600x1200.jpg
+  converted alphacoders-1140631-1600x1200.jpg
+  converted alphacoders-1392276-1600x1200.jpg
+  converted alphacoders-1126060-1600x1200.jpg
+  converted alphacoders-1126933-1600x1200.jpg
+  converted alphacoders-1054374-1600x1200.jpg
+  converted alphacoders-570778-1600x1200.jpg
+  converted alphacoders-570777-1600x1200.jpg
+  converted alphacoders-570779-1600x1200.jpg
+  converted alphacoders-602018-1600x1200.jpg
+  converted alphacoders-731996-1600x1200.jpg
+  converted alphacoders-1026346-1600x1200.jpg
+  converted alphacoders-841718-1600x1200.jpg
+  converted alphacoders-880177-1600x1200.jpg
+  converted alphacoders-940528-1600x1200.jpg
+  converted alphacoders-1174939-1600x1200.jpg
+  converted alphacoders-1010064-1600x1200.jpg
+  converted alphacoders-1070119-1600x1200.jpg
+  converted alphacoders-962978-1600x1200.jpg
+  converted alphacoders-1213573-1600x1200.jpg
+  converted alphacoders-872311-1600x1200.jpg
+  converted alphacoders-1112278-1600x1200.jpg
+  converted alphacoders-1113008-1600x1200.jpg
+
+Done. downloaded_ok=110 converted=110 manifest=/home/paul/syncthing/earth/OpenPaperPictures/images/new_downloads_manifest.json
